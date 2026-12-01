@@ -34,7 +34,7 @@ jobs:
           cut -d: -f1 legacy-identity-inventory/matches.txt | sort -u > legacy-identity-inventory/paths.txt
           wc -l legacy-identity-inventory/matches.txt legacy-identity-inventory/paths.txt > legacy-identity-inventory/counts.txt
           echo "Historical tags, commit history, attribution terms and API names require review before renaming." > legacy-identity-inventory/README.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: legacy-identity-inventory-${{ github.run_id }}
           path: legacy-identity-inventory/
